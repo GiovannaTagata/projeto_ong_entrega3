@@ -27,14 +27,12 @@ O JavaScript é usado para manipular o DOM, criar um sistema básico de **SPA (S
 /entrega3
 │
 ├── index.html
-├── projetos.html
-├── cadastro.html
 ├── /assets
-│   └── /imagens
+│   └── /images
 ├── /css
 │   └── style.css
 └── /js
-    └── main.js
+    └── app.js
 ```
 
 ## ✅ Critérios de Avaliação
